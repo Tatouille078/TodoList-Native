@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Pressable, Text, View } from "react-native"
 
-const DoubleSquare = () => {
+const Header = () => {
     
     const [date, setDate] = useState(new Date)
 
@@ -12,4 +12,4 @@ const DoubleSquare = () => {
     )
 }
 
-export default DoubleSquare
+export default Header
